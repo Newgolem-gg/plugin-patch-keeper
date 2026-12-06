@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin patch keeper",
+    "description": "Keeps local changes to installed DSH plugin files in one place and re-applies them after a plugin update overwrites them."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "plugin-patch-keeper",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "Keeps the small edits you made to third-party DSH plugins and re-applies them automatically after the plugin updates overwrite the files.",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "cordis",
+    "patch",
+    "deepseek-harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Newgolem-gg/plugin-patch-keeper.git"
+  },
+  "homepage": "https://github.com/Newgolem-gg/plugin-patch-keeper#readme",
+  "bugs": {
+    "url": "https://github.com/Newgolem-gg/plugin-patch-keeper/issues"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/**/*.mjs",
+    "lib/index.js",
+    "patches/**/*.mjs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "插件补丁保管员",
+      "en": "Plugin patch keeper"
+    },
+    "icon": "wrench"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  }
+}
