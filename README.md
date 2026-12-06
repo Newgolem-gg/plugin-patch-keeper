@@ -2,7 +2,7 @@
 
 For every third-party DSH plugin, any local change you or your agent made — a custom script, a patch, a small tweak — is collected here. When a plugin update overwrites the file, the bundle re-applies those changes the next time DSH starts.
 
-针对DSH的所有第三方插件，凡是被主人或机器人改过的地方，比如加个教本补丁什么的。都收在这里。等到插件作者更新、把文件覆盖掉之后，装备包会在下次 DSH 启动时把改动重新打上。
+针对DSH的所有第三方插件，凡是被主人或机器人改过的地方，比如加个脚本补丁什么的。都收在这里。等到插件作者更新、把文件覆盖掉之后，装备包会在下次 DSH 启动时把改动重新打上。
 
 **这个版本默认不带任何补丁**：装上去不会改动任何已安装的插件，只提供存放和自动重打的机制。补丁要自己加，写法见下。
 
